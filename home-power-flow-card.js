@@ -774,16 +774,19 @@
     :host { display:block; width:100%; }
     * { box-sizing:border-box; }
     .card.alt { position:relative; width:100%; max-width:var(--hpf-max-width,100000px); margin:0 auto; border-radius:22px; overflow:hidden; color:var(--hpf-text,#fff); font-family:var(--primary-font-family,Arial,sans-serif); background:var(--hpf-alt-bg,linear-gradient(160deg,#15232f,#0b141c)); box-shadow:0 12px 40px rgba(0,0,0,.28); padding:16px 18px 14px; container-type:inline-size; }
-    .alt-head { display:flex; align-items:flex-start; gap:12px; margin-bottom:8px; }
-    .alt-titles { flex:1; min-width:0; }
+    /* The title keeps its own width; when the chips don't fit beside it they
+       move to the next line instead of sliding over the title. */
+    .alt-head { display:flex; flex-wrap:wrap; align-items:flex-start; gap:8px 12px; margin-bottom:8px; }
+    .alt-titles { flex:1 0 auto; max-width:100%; min-width:0; }
     .alt-title { font-size:22px; font-weight:750; letter-spacing:-.02em; color:var(--hpf-title-color,inherit); line-height:1.15; }
     .alt-sub { font-size:13px; opacity:.75; margin-top:2px; }
-    .alt-meta { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:6px; font-size:13px; }
+    .alt-meta { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:6px; font-size:13px; flex:1 1 auto; min-width:0; max-width:100%; }
     .alt-chip { display:inline-flex; align-items:center; gap:5px; padding:4px 10px; border-radius:999px; background:var(--hpf-panel-bg,rgba(8,29,52,.78)); border:1px solid var(--hpf-border,rgba(255,255,255,.16)); white-space:nowrap; }
     .alt-chip ha-icon { --mdc-icon-size:15px; width:15px; height:15px; }
     .alt-chip.stale { color:#ffb74d; border-color:rgba(255,183,77,.55); }
     .alt-chip:empty { display:none; }
-    .bins-chip { gap:10px; } .bins-chip.today { border:2px solid rgba(255,183,77,.9); }
+    .bins-chip { gap:10px; max-width:100%; overflow:hidden; } .bins-chip.today { border:2px solid rgba(255,183,77,.9); }
+    .bins-chip .bin-txt { overflow:hidden; text-overflow:ellipsis; }
     .bin-seg { display:inline-flex; align-items:center; gap:6px; } .bin-icons { display:inline-flex; gap:1px; } .bin-svg { display:block; flex:none; }
     .alt-today { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; align-items:center; }
     .alt-today-h { font-weight:700; font-size:13px; opacity:.8; margin-right:4px; }
