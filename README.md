@@ -84,7 +84,7 @@ Pick a style under **View style** at the top of the editor. All styles use the s
 | | |
 |---|---|
 | ![Compact rings](https://github.com/mimikm/Home-Power-Flow-Card/raw/main/images/style-rings.png) **⭕ Compact rings**<br>Round icons around a hub, with battery level and self-sufficiency as rings (the self-powered summary in the middle can be switched off; circle size, height limit and positions are adjustable for small wall displays). Small and tidy, great for phones and Sections dashboards. | ![Energy river](https://github.com/mimikm/Home-Power-Flow-Card/raw/main/images/style-river.png) **🌊 Energy river**<br>Where your power comes from and where it goes, as flowing bands as wide as the power they carry. |
-| ![Tiles](https://github.com/mimikm/Home-Power-Flow-Card/raw/main/images/style-tiles.png) **🔲 Tiles**<br>Big numbers in tidy tiles with history graphs behind them, a self-sufficiency ring and battery bars. Ideal for wall tablets. | ![At a glance](https://github.com/mimikm/Home-Power-Flow-Card/raw/main/images/style-glance.png) **👀 At a glance**<br>One plain-language headline, like "Running on sunshine" or "Running on battery", that you can read from across the room. The colour changes with the situation. Each battery with a state of charge sensor gets a small tile with its charge, a fill bar, power and what it's doing (switch **Battery tiles** off for plain chips instead). |
+| ![Tiles](https://github.com/mimikm/Home-Power-Flow-Card/raw/main/images/style-tiles.png) **🔲 Tiles**<br>Big numbers in tidy tiles with history graphs behind them, a self-sufficiency ring and battery bars. Ideal for wall tablets. | ![At a glance](https://github.com/mimikm/Home-Power-Flow-Card/raw/main/images/style-glance.png) **👀 At a glance**<br>One plain-language headline, like "Running on sunshine" or "Running on battery", that you can read from across the room. It names the one or two sources really powering the house (trickles under 10% are listed underneath, not in the headline). The colour changes with the situation. Each battery with a state of charge sensor gets a small tile with its charge, a fill bar, power and what it's doing (switch **Battery tiles** off for plain chips instead). |
 | ![Schematic](https://github.com/mimikm/Home-Power-Flow-Card/raw/main/images/style-schematic.png) **📐 Schematic**<br>A technical one-line diagram with electrical symbols on grid paper, Blueprint arrows and an engineering title block. | |
 
 **🖼️ Classic**, the original style with your own background picture and freely placed boxes, stays the default and works exactly as before.
@@ -791,7 +791,7 @@ Each device gets a stable internal `id` automatically. `connects_to` refers to t
 | `power_unit` | `auto` | `auto` (kW from 1000 W), `w` (always W) or `kw` (always kW) |
 | `flow_look_day` | `classic` | Flow line look: `classic`, `neon`, `stream`, `marching`, `minimal`, `blueprint` or `static` |
 | `flow_look_night` | `same` | Look at night (sun below the horizon): `same` as day or any look above |
-| `flow_style` | `curved` | `curved`, `orthogonal` (right-angle lines that avoid boxes) or `manual` (your own bend points) |
+| `flow_style` | `curved` | `curved`, `orthogonal` (right-angle lines that avoid boxes) or `manual` (your own bend points). Each device can also choose which side its lines attach to (`line_side`) |
 | `flow_routes` / `phone_flow_routes` | — | Manual line bend points per connection (set in the layout editor) |
 | `time_format` | `24h` | `24h` or `12h` for the clock |
 | `weather_entity` | — | Weather entity for the weather box |
@@ -883,6 +883,7 @@ Each device gets a stable internal `id` automatically. `connects_to` refers to t
 | `battery_charge_limit` | Batteries only: charge limit % (default `100`) |
 | `utility_unit` | Gas only: `m³` (default) or `kWh` |
 | `gas_cv` | Gas only: calorific value in MJ/m³ for m³ ↔ kWh conversion (default `39.5`) |
+| `line_side` | Classic style: which side of the box this device's lines attach to: `top`, `bottom`, `left` or `right` (default: automatic) |
 | `angle` | Compact rings: this device's position around the middle in degrees, overriding `rings_angles` |
 | `extra_entities` | Up to 10 extra readings, each with `entity`, `icon` and optional `decimals` (`0`–`4`; default: Home Assistant's display precision) |
 | `extra_entities_scale` | Text size of this device's extra entities; overrides the card-wide setting |
