@@ -28,6 +28,7 @@ extra_entities_scale: 1.2    # slightly bigger text for extra readings
 
 # ---------- Background, weather and seasons ----------
 weather_entity: weather.home
+weather_indoor_entity: sensor.living_room_temperature
 sun_entity: sun.sun
 weather_effects: true
 weather_effects_amount: 1

@@ -64,6 +64,8 @@ HACS adds the dashboard resource for you, and shows new versions under **HACS �
 
 > **Added it earlier as a custom repository?** Nothing to do: it's the same repository, so it keeps updating as usual.
 
+> **Want to try a beta?** Beta versions are published as pre-releases. In **HACS / Marketplace**, open Home Power Flow Card, open the ⋮ menu, choose **Redownload**, turn on **Show beta versions** and pick the beta. Choose the latest normal version the same way to go back.
+
 ### Manual
 
 1. Download `home-power-flow-card.js` from the [latest release](https://github.com/mimikm/Home-Power-Flow-Card/releases)
@@ -151,6 +153,7 @@ Pick a style under **View style** at the top of the editor. All styles use the s
 - Text is boosted automatically on phones so it stays readable
 - Full support for Home Assistant's **Sections** dashboards
 - **⛶ Full screen** for wall tablets and room displays: tap the button in the corner and the card fills the whole screen with no corners or borders, and keeps the screen awake. Where a device doesn't allow true full screen, the card fills the whole app window instead (covering Home Assistant's header and sidebar). Portrait screens use the portrait layout. Tap the button again, or press Esc, to leave
+- Works with **card-mod**: your styles stay applied, also after switching to full screen and back
 - Tested on desktop browsers and the iOS app
 
 ### 🗑️ Bin collection
@@ -158,7 +161,7 @@ Pick a style under **View style** at the top of the editor. All styles use the s
 - Dates from **your Home Assistant calendars** (one per bin, or one shared calendar with match words) or a simple **repeating schedule**
 
 ### 🌤️ Weather, stats and grid
-- **Weather & clock** box from any weather entity (12 or 24 hour)
+- **Weather & clock** box from any weather entity (12 or 24 hour), with an optional **indoor temperature** line from any sensor (🏠 21.4 °C)
 - **Today panel** with up to 20 statistics (solar yield, grid import/export, anything with a number), each with its own icon, updating live
 - **Dock the Today panel** to any edge of the card like a taskbar: always visible, or **auto-hide** as a small tab that slides out on hover or tap (separately for the phone layout)
 - **Self-sufficiency & self-consumption** (optional): how much of your electricity didn't come from the grid, and how much of your solar you used yourself, both live and for today
@@ -176,7 +179,7 @@ Pick a style under **View style** at the top of the editor. All styles use the s
 - Tap any device to open its Home Assistant details, or choose your own **tap, hold and double-tap actions** per device and panel
 
 ### 🌐 Languages
-The card and its editor are available in **English**, **Polish**, **Spanish** and **German** (German reviewed by [@mphlipp](https://github.com/mphlipp)), and automatically follow the language set in your Home Assistant profile. Your own names and titles are never changed. Other languages fall back to English.
+The card and its editor are available in **English**, **Polish**, **Spanish**, **German** (German reviewed by [@mphlipp](https://github.com/mphlipp)) and **Dutch** (new in 0.15.0, not yet reviewed: corrections are welcome in [translations/nl.md](translations/nl.md)), and automatically follow the language set in your Home Assistant profile. Your own names and titles are never changed. Other languages fall back to English.
 
 ### 💾 Backup & Restore
 Export your whole card configuration as a JSON file with one click, and import it again later. Handy before big changes, or to share a working setup.
@@ -533,6 +536,7 @@ extra_entities_scale: 1.2    # slightly bigger text for extra readings
 
 # ---------- Background, weather and seasons ----------
 weather_entity: weather.home
+weather_indoor_entity: sensor.living_room_temperature
 sun_entity: sun.sun
 weather_effects: true
 weather_effects_amount: 1
@@ -795,6 +799,7 @@ Each device gets a stable internal `id` automatically. `connects_to` refers to t
 | `flow_routes` / `phone_flow_routes` | — | Manual line bend points per connection (set in the layout editor) |
 | `time_format` | `24h` | `24h` or `12h` for the clock |
 | `weather_entity` | — | Weather entity for the weather box |
+| `weather_indoor_entity` | — | Optional temperature sensor shown as an indoor line (🏠) in the weather box, and next to the weather in the other view styles |
 | `sun_entity` | `sun.sun` | Switches between the day and night backgrounds, and gives the sun times for pictures through the day |
 | `background` | built-in | Day background image URL (the built-in pictures load from this GitHub repository) |
 | `background_night` | built-in | Night background image URL |
