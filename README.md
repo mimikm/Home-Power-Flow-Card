@@ -179,7 +179,7 @@ Pick a style under **View style** at the top of the editor. All styles use the s
 - Tap any device to open its Home Assistant details, or choose your own **tap, hold and double-tap actions** per device and panel
 
 ### 🌐 Languages
-The card and its editor are available in **English**, **Polish**, **Spanish**, **German** (German reviewed by [@mphlipp](https://github.com/mphlipp)) and **Dutch** (new in 0.15.0, not yet reviewed: corrections are welcome in [translations/nl.md](translations/nl.md)), and automatically follow the language set in your Home Assistant profile. Your own names and titles are never changed. Other languages fall back to English.
+The card and its editor are available in **English**, **Polish**, **Spanish**, **German** (German reviewed by [@mphlipp](https://github.com/mphlipp)) and **Dutch** (reviewed by [@Henk-1959](https://github.com/Henk-1959)), and automatically follow the language set in your Home Assistant profile. Your own names and titles are never changed. Other languages fall back to English.
 
 ### 💾 Backup & Restore
 Export your whole card configuration as a JSON file with one click, and import it again later. Handy before big changes, or to share a working setup.
@@ -922,6 +922,7 @@ Suggestions, bug reports and improvements are very welcome, so please [open an i
 This project started as a personal dashboard improvement and is growing into a community project. Thank you to everyone testing it, suggesting improvements and helping make it better.
 
 - 🇩🇪 German translation reviewed by [@mphlipp](https://github.com/mphlipp)
+- 🇳🇱 Dutch translation reviewed by [@Henk-1959](https://github.com/Henk-1959)
 
 Grid mix data: [Carbon Intensity API](https://carbonintensity.org.uk/) by the National Energy System Operator (NESO).
 

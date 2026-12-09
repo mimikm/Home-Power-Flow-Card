@@ -1,19 +1,20 @@
 # Dutch translation
 
-All card and editor texts in Dutch (Nederlands). This is a first version, added in 0.15.0-beta.1 for [#23](https://github.com/mimikm/Home-Power-Flow-Card/issues/23) and not yet reviewed by a native speaker. Suggestions are welcome: open an issue with the row number and your wording, or edit this file in a pull request.
+All card and editor texts in Dutch (Nederlands). Reviewed by [@Henk-1959](https://github.com/Henk-1959) in [#23](https://github.com/mimikm/Home-Power-Flow-Card/issues/23). Suggestions are welcome: open an issue with the row number and your wording, or edit this file in a pull request.
 
 Notes:
 - `{n}`, `{p}`, `{e}` etc. are placeholders filled in by the card (numbers, power, entity names) and must stay as they are.
+- Wording follows Dutch usage in the Netherlands (e.g. *afvalinzameling*, *zelfvoorziening*, *eigenverbruik*).
 - Device and Today-row names you type yourself are never translated.
 
 | # | English | Dutch |
 |---|---|---|
 | 1 | Today | Vandaag |
 | 2 | Energy Flow | Energiestroom |
-| 3 | Self-sufficiency now | Zelfvoorzienend nu |
-| 4 | Self-sufficiency today | Zelfvoorzienend vandaag |
-| 5 | Self-consumption now | Eigen verbruik nu |
-| 6 | Self-consumption today | Eigen verbruik vandaag |
+| 3 | Self-sufficiency now | Zelfvoorziening nu |
+| 4 | Self-sufficiency today | Zelfvoorziening vandaag |
+| 5 | Self-consumption now | Eigenverbruik nu |
+| 6 | Self-consumption today | Eigenverbruik vandaag |
 | 7 | Updated | Bijgewerkt |
 | 8 | just now | zojuist |
 | 9 | {n}s ago | {n} s geleden |
@@ -27,7 +28,7 @@ Notes:
 | 17 | to {p}% | tot {p}% |
 | 18 | at reserve | op reserve |
 | 19 | at {p}% | op {p}% |
-| 20 | Grid | Net |
+| 20 | Grid | Elektriciteitsnet |
 | 21 | Great Britain | Groot-Brittannië |
 | 22 | Loading grid data… | Netgegevens laden… |
 | 23 | Grid data unavailable | Netgegevens niet beschikbaar |
@@ -53,7 +54,7 @@ Notes:
 | 43 | 🔋 Battery | 🔋 Batterij |
 | 44 | 🧠 Gateway | 🧠 Gateway |
 | 45 | 🏠 House | 🏠 Huis |
-| 46 | ⚡ Grid | ⚡ Net |
+| 46 | ⚡ Grid | ⚡ Elektriciteitsnet |
 | 47 | ⛽ Generator | ⛽ Generator |
 | 48 | 💧 Water | 💧 Water |
 | 49 | 🔥 Gas | 🔥 Gas |
@@ -85,9 +86,9 @@ Notes:
 | 75 | Uploading… | Uploaden… |
 | 76 | Upload failed - check that you are an admin user and try again. | Uploaden mislukt - controleer of je een beheerder bent en probeer het opnieuw. |
 | 77 | Sun entity (switches day/night background) | Zon-entiteit (wisselt dag-/nachtachtergrond) |
-| 78 | Flow threshold (W) | Stroomdrempel (W) |
+| 78 | Flow threshold (W) | Vermogensdrempel (W) |
 | 79 | Flow animation speed (seconds) | Snelheid stroomanimatie (seconden) |
-| 80 | Particle stagger (seconds) | Tussenruimte deeltjes (seconden) |
+| 80 | Particle stagger (seconds) | Tijd tussen animatiedeeltjes (seconden) |
 | 81 | Not selected | Niet geselecteerd |
 | 82 | Last updated box | Vak Laatst bijgewerkt |
 | 83 | Optional small box showing how long ago an entity was updated, e.g. your inverter's data. Uses the entity's own timestamp if it has one. Turns amber when the data is older than the warning time. | Optioneel klein vak dat toont hoe lang geleden een entiteit is bijgewerkt, bijv. de gegevens van je omvormer. Gebruikt de eigen tijdstempel van de entiteit als die er is. Wordt oranje als de gegevens ouder zijn dan de waarschuwingstijd. |
@@ -113,7 +114,7 @@ Notes:
 | 103 | Custom colours | Eigen kleuren |
 | 104 | Panel colour | Paneelkleur |
 | 105 | Text colour | Tekstkleur |
-| 106 | Panel opacity | Paneeldekking |
+| 106 | Panel opacity | Ondoorzichtigheid paneel |
 | 107 | Flow line style | Stijl stroomlijnen |
 | 108 | Curved | Gebogen |
 | 109 | Right angles (avoid boxes) | Rechte hoeken (om vakken heen) |
@@ -122,7 +123,7 @@ Notes:
 | 112 | Always W | Altijd W |
 | 113 | Always kW | Altijd kW |
 | 114 | History hours | Geschiedenis (uren) |
-| 115 | History opacity | Dekking geschiedenis |
+| 115 | History opacity | Ondoorzichtigheid grafiek |
 | 116 | 6 h | 6 u |
 | 117 | 12 h | 12 u |
 | 118 | 24 h | 24 u |
@@ -173,8 +174,8 @@ Notes:
 | 163 | ↔ Normal | ↔ Normaal |
 | 164 | ↔ Inverted | ↔ Omgekeerd |
 | 165 | Visual direction only | Alleen visuele richting |
-| 166 | Show history graph | Geschiedenisgrafiek tonen |
-| 167 | Power history as a faint graph behind the box. Range and opacity are under Appearance. | Vermogensgeschiedenis als vage grafiek achter het vak. Bereik en dekking staan onder Uiterlijk. |
+| 166 | Show history graph | Historische grafiek tonen |
+| 167 | Power history as a faint graph behind the box. Range and opacity are under Appearance. | Vermogensgeschiedenis als vage grafiek achter het vak. Bereik en ondoorzichtigheid staan onder Uiterlijk. |
 | 168 | Show charge/discharge glow | Gloed bij laden/ontladen tonen |
 | 169 | Pulses the box when actively charging or discharging. | Het vak pulseert tijdens actief laden of ontladen. |
 | 170 | Show time remaining | Resterende tijd tonen |
@@ -197,35 +198,35 @@ Notes:
 | 187 | To | Naar |
 | 188 | From → To | Van → Naar |
 | 189 | To → From | Naar → Van |
-| 190 | Auto — use live power signs | Auto — volgens teken live vermogen |
+| 190 | Auto — use live power signs | Automatisch — op basis van positief of negatief vermogen |
 | 191 | Remove connection | Verbinding verwijderen |
 | 192 | ＋ Add connection | ＋ Verbinding toevoegen |
-| 193 | Today statistics | Statistieken vandaag |
+| 193 | Today statistics | Dagstatistieken |
 | 194 | Add up to 20 custom statistics. Choose your own name, entity and icon. | Voeg tot 20 eigen statistieken toe. Kies zelf naam, entiteit en pictogram. |
 | 195 | Material Design Icon | Material Design-pictogram |
 | 196 | Custom icon override | Eigen pictogram (vervangt) |
 | 197 | ＋ Add statistic | ＋ Statistiek toevoegen |
 | 198 | No statistics added. | Geen statistieken toegevoegd. |
 | 199 | Statistic | Statistiek |
-| 200 | Self-sufficiency | Zelfvoorzienendheid |
-| 201 | Self-consumption | Eigen verbruik |
+| 200 | Self-sufficiency | Zelfvoorziening |
+| 201 | Self-consumption | Eigenverbruik |
 | 202 | : share of your home's electricity that didn't come from the grid. | : deel van de elektriciteit in huis dat niet van het net kwam. |
 | 203 | : share of your solar you used yourself instead of exporting. Shown at the top of the Today panel. | : deel van je zonne-energie dat je zelf gebruikte in plaats van terug te leveren. Getoond bovenaan het paneel Vandaag. |
 | 204 | Now | Nu |
 | 205 | is calculated automatically from your devices; | wordt automatisch berekend uit je apparaten; |
 | 206 | today | vandaag |
 | 207 | uses the daily energy sensors below. | gebruikt de dagelijkse energiesensoren hieronder. |
-| 208 | Daily energy sensors (kWh or Wh). Self-sufficiency today needs import and consumption; self-consumption today needs solar and export. | Dagelijkse energiesensoren (kWh of Wh). Zelfvoorzienend vandaag heeft afname en verbruik nodig; eigen verbruik vandaag heeft zonne-opwek en teruglevering nodig. |
+| 208 | Daily energy sensors (kWh or Wh). Self-sufficiency today needs import and consumption; self-consumption today needs solar and export. | Dagelijkse energiesensoren (kWh of Wh). Zelfvoorziening vandaag heeft afname en verbruik nodig; eigenverbruik vandaag heeft zonneproductie en teruglevering nodig. |
 | 209 | Grid import today | Netafname vandaag |
 | 210 | Grid export today | Teruglevering vandaag |
-| 211 | Solar production today | Zonne-opwek vandaag |
-| 212 | Home consumption today | Huisverbruik vandaag |
+| 211 | Solar production today | Zonneproductie vandaag |
+| 212 | Home consumption today | Woningverbruik vandaag |
 | 213 | Calculate consumption instead (import + solar − export + battery discharge − battery charge) | Verbruik berekenen (afname + zon − teruglevering + batterij ontladen − batterij laden) |
 | 214 | Battery charge today (optional, for calculated consumption) | Batterij geladen vandaag (optioneel, voor berekend verbruik) |
 | 215 | Battery discharge today (optional, for calculated consumption) | Batterij ontladen vandaag (optioneel, voor berekend verbruik) |
 | 216 | off | uit |
 | 217 | Choose flow colour | Stroomkleur kiezen |
-| 218 | Drag to reorder | Sleep om te herordenen |
+| 218 | Drag to reorder | Slepen om de volgorde te wijzigen |
 | 219 | Duplicate device | Apparaat dupliceren |
 | 220 | Leave empty for no title | Laat leeg voor geen titel |
 | 221 | Leave empty for none | Laat leeg voor geen |
@@ -252,7 +253,7 @@ Notes:
 | 242 | Phone dock edge | Rand op telefoon |
 | 243 | Phone auto-hide | Automatisch verbergen op telefoon |
 | 244 | Docked panels sit on an edge of the card and can't be dragged. Auto-hide shrinks the panel to a tab that slides out on hover or tap. | Vaste panelen zitten aan een rand van de kaart en kunnen niet versleept worden. Automatisch verbergen verkleint het paneel tot een tab die uitschuift bij aanwijzen of tikken. |
-| 245 | Box opacity | Dekking vakken |
+| 245 | Box opacity | Ondoorzichtigheid vakken |
 | 246 | Card shape | Kaartvorm |
 | 247 | 3:2 (default) | 3:2 (standaard) |
 | 248 | 21:9 (ultra-wide) | 21:9 (ultrabreed) |
@@ -294,7 +295,7 @@ Notes:
 | 284 | Classic | Klassiek |
 | 285 | Neon | Neon |
 | 286 | Energy stream | Energiestroom |
-| 287 | Marching | Marcherend |
+| 287 | Marching | Lopende animatie |
 | 288 | Minimal | Minimaal |
 | 289 | Blueprint | Blauwdruk |
 | 290 | Static | Statisch |
@@ -324,7 +325,7 @@ Notes:
 | 314 | Halloween | Halloween |
 | 315 | Christmas | Kerst |
 | 316 | Easter | Pasen |
-| 317 | Custom dates | Eigen data |
+| 317 | Custom dates | Aangepaste datums |
 | 318 | Season | Seizoen |
 | 319 | Upload | Uploaden |
 | 320 | Uses day picture | Gebruikt dagfoto |
@@ -339,7 +340,7 @@ Notes:
 | 329 | Amount | Hoeveelheid |
 | 330 | Lightning flashes in thunderstorms | Bliksemflitsen bij onweer |
 | 331 | Try it on the card preview | Probeer het op het kaartvoorbeeld |
-| 332 | Heavy rain | Zware regen |
+| 332 | Heavy rain | Hevige regen |
 | 333 | Storm | Onweer |
 | 334 | Sleet | Natte sneeuw |
 | 335 | Hail | Hagel |
@@ -358,10 +359,10 @@ Notes:
 | 348 | Your background picture with floating boxes and flow lines. | Je achtergrondfoto met zwevende vakken en stroomlijnen. |
 | 349 | Round icons around a hub. Small and tidy, great for phones and Sections dashboards. | Ronde pictogrammen rond een middelpunt. Klein en overzichtelijk, ideaal voor telefoons en dashboards met secties. |
 | 350 | Where your power comes from and where it goes, as flowing bands sized by power. | Waar je energie vandaan komt en waar hij heen gaat, als stromende banden naar vermogen. |
-| 351 | Big numbers in tidy tiles with history graphs. Ideal for wall tablets. | Grote getallen in nette tegels met geschiedenisgrafieken. Ideaal voor wandtablets. |
+| 351 | Big numbers in tidy tiles with history graphs. Ideal for wall tablets. | Grote getallen in nette tegels met historische grafieken. Ideaal voor wandtablets. |
 | 352 | One plain-language headline you can read from across the room. | Eén kop in gewone taal die je van de andere kant van de kamer kunt lezen. |
 | 353 | A technical one-line diagram with electrical symbols on grid paper. | Een technisch eenlijnschema met elektrische symbolen op ruitjespapier. |
-| 354 | Background pictures, box positions, box sizes and line shapes only apply to the Classic style. Devices, colours, theme, Today statistics and history graphs work in every style. | Achtergrondfoto's, posities en grootte van vakken en lijnvormen gelden alleen voor de stijl Klassiek. Apparaten, kleuren, thema, statistieken Vandaag en geschiedenisgrafieken werken in elke stijl. |
+| 354 | Background pictures, box positions, box sizes and line shapes only apply to the Classic style. Devices, colours, theme, Today statistics and history graphs work in every style. | Achtergrondfoto's, posities en grootte van vakken en lijnvormen gelden alleen voor de stijl Klassiek. Apparaten, kleuren, thema, dagstatistieken en historische grafieken werken in elke stijl. |
 | 355 | Producing | Opwek |
 | 356 | Using | Verbruik |
 | 357 | Charging | Laden |
@@ -398,32 +399,32 @@ Notes:
 | 388 | Date | Datum |
 | 389 | Time | Tijd |
 | 390 | Weather | Weer |
-| 391 | Bin collection | Afvalophaling |
-| 392 | Shows which bins go out: all day before collection ("Tomorrow") and on collection day ("Today"). Give each bin its own calendar, or use match words when one calendar holds several bins. No calendar? Use a repeating schedule. | Toont welke containers buiten moeten: de hele dag vóór de ophaling ("Morgen") en op de ophaaldag ("Vandaag"). Geef elke container een eigen agenda, of gebruik zoekwoorden als één agenda meerdere containers bevat. Geen agenda? Gebruik een vast schema. |
-| 393 | Show bin collection | Afvalophaling tonen |
+| 391 | Bin collection | Afvalinzameling |
+| 392 | Shows which bins go out: all day before collection ("Tomorrow") and on collection day ("Today"). Give each bin its own calendar, or use match words when one calendar holds several bins. No calendar? Use a repeating schedule. | Toont welke containers buiten moeten: de hele dag vóór de inzameling ("Morgen") en op de inzameldag ("Vandaag"). Geef elke container een eigen agenda, of gebruik zoekwoorden als één agenda meerdere containers bevat. Geen agenda? Gebruik een vast schema. |
+| 393 | Show bin collection | Afvalinzameling tonen |
 | 394 | Show | Tonen |
-| 395 | Day before and collection day | Dag ervoor en ophaaldag |
-| 396 | Always show the next collection | Altijd de volgende ophaling tonen |
-| 397 | Dates from | Data uit |
+| 395 | Day before and collection day | Dag ervoor en inzameldag |
+| 396 | Always show the next collection | Altijd de volgende inzameling tonen |
+| 397 | Dates from | Datums ophalen uit |
 | 398 | Calendar | Agenda |
 | 399 | Repeating schedule | Vast schema |
-| 400 | A collection date | Een ophaaldatum |
+| 400 | A collection date | Een inzameldatum |
 | 401 | Repeats | Herhaalt |
 | 402 | Every week | Elke week |
 | 403 | Every {n} weeks | Elke {n} weken |
-| 404 | Skip dates (optional) | Data overslaan (optioneel) |
-| 405 | Extra dates (optional) | Extra data (optioneel) |
+| 404 | Skip dates (optional) | Datums overslaan (optioneel) |
+| 405 | Extra dates (optional) | Extra datums (optioneel) |
 | 406 | Match words (optional) | Zoekwoorden (optioneel) |
 | 407 | Only if one calendar has several bins, e.g. recycling, blue | Alleen als één agenda meerdere containers heeft, bijv. papier, blauw |
 | 408 | Bin name | Naam container |
 | 409 | ＋ Add bin | ＋ Container toevoegen |
-| 410 | Bins badge | Afvalbadge |
+| 410 | Bins badge | Afvalindicator |
 | 411 | Bins | Afval |
 | 412 | Bin | Container |
 | 413 | Tomorrow | Morgen |
-| 414 | Next collection | Volgende ophaling |
-| 415 | Set a collection date to see the next one. | Stel een ophaaldatum in om de volgende te zien. |
-| 416 | No collection found in the next 6 weeks. | Geen ophaling gevonden in de komende 6 weken. |
+| 414 | Next collection | Volgende inzameling |
+| 415 | Set a collection date to see the next one. | Stel een inzameldatum in om de volgende te zien. |
+| 416 | No collection found in the next 6 weeks. | Geen inzameling gevonden in de komende 6 weken. |
 | 417 | Choose a calendar. | Kies een agenda. |
 | 418 | 1 bin | 1 container |
 | 419 | {n} bins | {n} containers |
@@ -456,12 +457,12 @@ Notes:
 | 446 | {n} connections | {n} verbindingen |
 | 447 | {n} of 4 on | {n} van 4 aan |
 | 448 | Full screen | Volledig scherm |
-| 449 | Exit full screen | Volledig scherm sluiten |
+| 449 | Exit full screen | Volledig scherm verlaten |
 | 450 | Show full-screen button | Knop volledig scherm tonen |
-| 451 | Keep the screen on in full screen | Scherm aan houden bij volledig scherm |
+| 451 | Keep the screen on in full screen | Scherm ingeschakeld houden in volledig scherm |
 | 452 | Tap actions | Tikacties |
 | 453 | Tap | Tik |
-| 454 | Hold | Vasthouden |
+| 454 | Hold | Lang indrukken |
 | 455 | Double tap | Dubbeltik |
 | 456 | Details | Details |
 | 457 | Go to page | Naar pagina |
@@ -470,13 +471,13 @@ Notes:
 | 460 | Open link | Link openen |
 | 461 | Nothing | Niets |
 | 462 | Assist | Assist |
-| 463 | Ask first | Eerst vragen |
+| 463 | Ask first | Eerst om bevestiging vragen |
 | 464 | Target entity (optional) | Doelentiteit (optioneel) |
 | 465 | Entity (optional) | Entiteit (optioneel) |
 | 466 | Entity, e.g. switch.ev_charger | Entiteit, bijv. switch.ev_charger |
 | 467 | Action, e.g. switch.turn_on | Actie, bijv. switch.turn_on |
 | 468 | {n} set | {n} ingesteld |
-| 469 | What tapping, holding or double-tapping each panel does. Devices have their own tap actions in their settings (Devices tab), and so does each Today row. | Wat tikken, vasthouden of dubbeltikken op elk paneel doet. Apparaten hebben hun eigen tikacties in hun instellingen (tab Apparaten), net als elke rij in Vandaag. |
+| 469 | What tapping, holding or double-tapping each panel does. Devices have their own tap actions in their settings (Devices tab), and so does each Today row. | Wat tikken, lang indrukken of dubbeltikken op elk paneel doet. Apparaten hebben hun eigen tikacties in hun instellingen (tab Apparaten), net als elke rij in Vandaag. |
 | 470 | Battery tiles | Batterijtegels |
 | 471 | A small tile for each battery with a state of charge sensor, showing its charge, a bar, power and what it is doing. Turn off to show batteries as chips with their charge level instead. | Een kleine tegel voor elke batterij met een laadtoestandsensor, met lading, balk, vermogen en wat hij doet. Zet uit om batterijen als chips met hun laadniveau te tonen. |
 | 472 | Three phases (L1, L2, L3) | Drie fasen (L1, L2, L3) |
@@ -510,9 +511,9 @@ Notes:
 | 500 | Main value | Hoofdwaarde |
 | 501 | The big number in the box. Flow lines always use the power sensor. | Het grote getal in het vak. Stroomlijnen gebruiken altijd de vermogenssensor. |
 | 502 | Also show the power in the small text | Vermogen ook in de kleine tekst tonen |
-| 503 | Change through the day | Wisselen door de dag |
+| 503 | Change through the day | Wisselen gedurende de dag |
 | 504 | Instead of one day and one night picture, use several, e.g. dawn, day, sunset and night. Each starts at a sun time or a clock time. | In plaats van één dag- en één nachtfoto, gebruik er meerdere, bijv. dageraad, dag, zonsondergang en nacht. Elke foto begint op een zonnetijd of een kloktijd. |
-| 505 | Each picture shows from its start until the next one begins. Sun times follow the seasons. Seasonal pictures still take over on their dates. | Elke foto is zichtbaar vanaf zijn start tot de volgende begint. Zonnetijden volgen de seizoenen. Seizoensfoto's nemen op hun data nog steeds over. |
+| 505 | Each picture shows from its start until the next one begins. Sun times follow the seasons. Seasonal pictures still take over on their dates. | Elke foto is zichtbaar vanaf zijn start tot de volgende begint. Zonnetijden volgen de seizoenen. Seizoensfoto's nemen op hun datums nog steeds over. |
 | 506 | Dawn | Dageraad |
 | 507 | Sunrise | Zonsopkomst |
 | 508 | Midday | Middag |
@@ -524,9 +525,9 @@ Notes:
 | 514 | Add picture | Foto toevoegen |
 | 515 | Use Dawn · Day · Sunset · Night | Dageraad · Dag · Zonsondergang · Nacht gebruiken |
 | 516 | {n} pictures through the day | {n} foto's door de dag |
-| 517 | Self-powered summary in the middle | Samenvatting zelfvoorzienend in het midden |
+| 517 | Self-powered summary in the middle | Overzicht zelfvoorziening in het midden |
 | 518 | Untick to leave the middle empty (or show the inverter's own reading), e.g. for a simple Grid, House and EV layout. | Vink uit om het midden leeg te laten (of de eigen waarde van de omvormer te tonen), bijv. voor een simpele indeling met Net, Huis en laadpaal. |
-| 519 | Self-powered box | Vak zelfvoorzienend |
+| 519 | Self-powered box | Zelfvoorzieningspaneel |
 | 520 | No custom connections — automatic topology is active. | Geen eigen verbindingen — automatische topologie is actief. |
 | 521 | Show clock in the header | Klok in de kop tonen |
 | 522 | Summary line under the header | Samenvattingsregel onder de kop |
